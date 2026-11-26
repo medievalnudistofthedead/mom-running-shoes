@@ -1,0 +1,4 @@
+# packed builds (tools/modkit.py pack) and release zips
+*.modpkg
+*.zip
+dist/

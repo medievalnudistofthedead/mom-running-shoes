@@ -1,0 +1,21 @@
+{
+  "id": "MOM_RUNNING_SHOES",
+  "name": "Mom's Running Shoes",
+  "version": "0.1.0",
+  "api": 2,
+  "entry": "main.lua",
+  "profile": "content",
+  "game_version": ">=0.7.6 <1.0.0",
+  "category": "GAMEPLAY",
+  "priority": 100,
+  "generations": [2],
+  "permissions": ["engine_internals"],
+  "affects_link": false,
+  "dependencies": [],
+  "optional_dependencies": [],
+  "conflicts": [],
+  "incompatible": [],
+  "experimental": false,
+  "github": "medievalnudistofthedead/mom-running-shoes",
+  "description": "Gold, Silver and Crystal: after your first rival battle, Mom gives you RUNNING SHOES. Hold B on foot to run at bicycle speed. Running through grass raises the wild encounter rate (RUN ENCOUNTERS in the mod options, +25% by default)."
+}
